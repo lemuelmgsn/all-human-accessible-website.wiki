@@ -53,6 +53,8 @@ Level AA compliance requires a contrast ratio of 3.0:1.
 
 Is text still legible?
 
+Check large che
+
 ## Check custom ::selection colors.
 
 Is the color contrast you set in your [::selection CSS declaration](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection) sufficient? Otherwise someone may not be able read it if they highlight it
