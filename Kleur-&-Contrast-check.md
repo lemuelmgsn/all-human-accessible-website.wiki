@@ -53,7 +53,9 @@ Level AA compliance requires a contrast ratio of 3.0:1.
 
 Is text still legible?
 
-Check large che
+Check large sized text
+
+https://github.com/lemuelmgsn/all-human-accessible-website/wiki/Kleur-&-Contrast-check#check-the-contrast-for-all-large-sized-text
 
 ## Check custom ::selection colors.
 
